@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mirza Rakha Dwi Pradana — Portfolio</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Professional, responsive, and elegant portfolio of Mirza Rakha Dwi Pradana." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light dark; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    h1, h2, h3, h4 { font-family: 'Marcellus', serif; }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-blue-50 via-sky-100 to-blue-200 text-slate-900">
+  <!-- Header / Nav -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/80 border-b border-sky-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="text-xl font-bold tracking-wide text-sky-800">Mirza</a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm font-medium">
+        <a class="hover:text-sky-700 transition" href="#about">About</a>
+        <a class="hover:text-sky-700 transition" href="#experience">Experience</a>
+        <a class="hover:text-sky-700 transition" href="#skills">Skills</a>
+        <a class="hover:text-sky-700 transition" href="#projects">Projects</a>
+        <a class="hover:text-sky-700 transition" href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="px-4 py-2 rounded-md bg-sky-600 text-white text-sm font-semibold hover:bg-sky-500 transition">Get in Touch</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative bg-gradient-to-tr from-sky-200 via-blue-100 to-sky-50">
+    <div class="max-w-6xl mx-auto px-4 py-20 grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-5xl sm:text-6xl font-bold leading-tight text-sky-900">Mirza Rakha Dwi Pradana</h1>
+        <p class="mt-4 text-lg text-slate-700">Backend Engineer (transitioning from QA) — focusing on Golang, REST APIs, and Database Management. Dedicated to building scalable, efficient, and reliable systems.</p>
+        <div class="mt-6 flex flex-wrap gap-3 text-sm">
+          <a class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white transition" href="mailto:mirzapradana2804@gmail.com">✉️ Email</a>
+          <a class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white transition" href="https://www.linkedin.com/in/mirzarakha/" target="_blank">in LinkedIn</a>
+          <a class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white transition" href="https://github.com/mirzarakha2804/" target="_blank">🐙 GitHub</a>
+        </div>
+      </div>
+      <div class="lg:justify-self-end">
+        <div class="rounded-2xl border border-sky-200 p-6 bg-white shadow-lg">
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm break-words">
+            <div>
+              <dt class="text-sky-700 font-semibold">Location</dt>
+              <dd>Jakarta, Indonesia</dd>
+            </div>
+            <div>
+              <dt class="text-sky-700 font-semibold">Phone</dt>
+              <dd>085161860499</dd>
+            </div>
+            <div>
+              <dt class="text-sky-700 font-semibold">Email</dt>
+              <dd class="break-words">mirzapradana2804@gmail.com</dd>
+            </div>
+            <div>
+              <dt class="text-sky-700 font-semibold">Focus</dt>
+              <dd>Go, REST API, SQL</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 border-t border-sky-200 bg-sky-50">
+    <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-3 gap-10">
+      <h2 class="text-2xl font-bold text-sky-800">About</h2>
+      <div class="lg:col-span-2 text-slate-700 leading-relaxed">
+        <p>I am a <strong>Backend Engineer</strong> transitioning from QA, with a strong foundation in Golang, SQL, and API Development. My background in QA provides me with a comprehensive perspective on system quality and reliability, enabling me to design backend services that are scalable and robust.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-16 border-t border-sky-200 bg-gradient-to-b from-sky-100 to-sky-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl font-bold text-sky-800 mb-8">Experience</h2>
+      <div class="grid gap-6">
+        <article class="rounded-xl border border-sky-200 p-6 bg-white shadow hover:shadow-lg transition">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+            <h3 class="font-semibold text-sky-700">QA Engineer — Shopee</h3>
+            <span class="text-sm text-slate-500">Apr 2023 – Present</span>
+          </div>
+          <ul class="mt-3 list-disc pl-5 text-sm text-slate-700">
+            <li>Built internal chatbot tools to streamline deployment tracking.</li>
+            <li>Designed and implemented automation services that reduced manual effort in testing & data setup.</li>
+            <li>Developed an image verification feature for automation, applying backend principles in efficiency and
+scalability.</li>
+                <li>Collaborated with cross-functional teams to ensure system stability across multiple regions.</li>
+          </ul>
+        </article>
+        <article class="rounded-xl border border-sky-200 p-6 bg-white shadow hover:shadow-lg transition">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+            <h3 class="font-semibold text-sky-700">Junior Engineer — Sea Labs Indonesia</h3>
+            <span class="text-sm text-slate-500">Oct 2022 – Apr 2023</span>
+          </div>
+          <ul class="mt-3 list-disc pl-5 text-sm text-slate-700">
+            <li>Trained in Backend Development, Frontend Development, and QA with hands-on projects.</li>
+            <li>Built backend APIs and services under mentorship, following best practices in system design.</li>
+            <li>Gained experience in database management, RESTful API design, and version control using Git.</li>
+            <li>Gained strong foundation in business architecture and technical specifications.</li>
+          </ul>
+        </article>
+        <article class="rounded-xl border border-sky-200 p-6 bg-white shadow hover:shadow-lg transition">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+            <h3 class="font-semibold text-sky-700">Backend Intern — CDC Universitas Pertamina</h3>
+            <span class="text-sm text-slate-500">Jun 2020 – Sep 2020</span>
+          </div>
+            <ul class="mt-3 list-disc pl-5 text-sm text-slate-700">
+                <li>Developed backend features for an online learning platform and admin panel.</li>
+                <li>Translated client needs into system requirements for efficient backend development.</li>
+                <li>Collaborated with frontend developers to ensure seamless integration of backend services.</li>
+                <li>Created system design documents outlining architecture and data flow.</li>
+                <li>Technologies used: PHP, MySQL, REST API.</li>
+            </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 border-t border-sky-200 bg-sky-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl font-bold text-sky-800 mb-8">Skills</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="rounded-lg border border-sky-200 p-4 bg-white shadow">
+          <h3 class="text-sm font-medium text-sky-700">Backend Development</h3>
+          <p class="mt-2 text-sm text-slate-700">Golang, PHP, SQL</p>
+        </div>
+        <div class="rounded-lg border border-sky-200 p-4 bg-white shadow">
+          <h3 class="text-sm font-medium text-sky-700">API & Database</h3>
+          <p class="mt-2 text-sm text-slate-700">REST API, PostgreSQL, MySQL</p>
+        </div>
+        <div class="rounded-lg border border-sky-200 p-4 bg-white shadow">
+          <h3 class="text-sm font-medium text-sky-700">DevOps & Tools</h3>
+          <p class="mt-2 text-sm text-slate-700">Git, Docker, Jenkins, Linux</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 border-t border-sky-200 bg-gradient-to-b from-sky-100 to-sky-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl font-bold text-sky-800 mb-8">Selected Projects</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <article class="rounded-lg border border-sky-200 p-6 bg-white shadow hover:shadow-lg transition">
+          <h3 class="font-medium text-sky-700">Survey App (Web)</h3>
+          <p class="mt-2 text-sm text-slate-700">A web-based survey app focusing on database and API design.</p>
+        </article>
+        <article class="rounded-lg border border-sky-200 p-6 bg-white shadow hover:shadow-lg transition">
+          <h3 class="font-medium text-sky-700">Internal Chatbot</h3>
+          <p class="mt-2 text-sm text-slate-700">An internal chatbot to notify the team about deployment status.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 border-t border-sky-200 bg-sky-50">
+    <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-3 gap-10 items-start">
+      <h2 class="text-2xl font-bold text-sky-800">Contact</h2>
+      <div class="lg:col-span-2">
+        <div class="rounded-lg border border-sky-200 p-6 bg-white shadow">
+          <p class="text-sm text-slate-700">Open to roles as Backend Engineer or QA Automation Engineer. Feel free to reach out via email or LinkedIn.</p>
+          <div class="mt-4 flex flex-wrap gap-3 text-sm">
+            <a class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white transition" href="mailto:mirzapradana2804@gmail.com">✉️ Email</a>
+            <a class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white transition" href="https://www.linkedin.com/in/mirzarakha/">in LinkedIn</a>
+            <a class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white transition" href="https://github.com/mirzarakha2804/">🐙 GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-xs text-sky-700">
+    © <span id="year"></span> Mirza Rakha Dwi Pradana
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
